@@ -7,4 +7,4 @@ publicHoistPattern:
   - vite # to allow importing vite/client
 
 overrides:
-  vite: 8.3.6
+  vite: 8.4.2
